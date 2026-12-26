@@ -1,0 +1,33 @@
+{
+  "isPlaceholder": true,
+  "note": "Sample timetable structure — confirm exact class days, times, and coach assignments with Toro Fitness.",
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "sessions": [
+    { "day": "Mon", "time": "07:00 AM", "programme": "Strength & Powerlifting", "slug": "strength-powerlifting", "zone": "Iron Floor", "coach": "Coach Slot 01 (Placeholder)", "level": "All Levels" },
+    { "day": "Mon", "time": "06:30 PM", "programme": "CrossFit", "slug": "crossfit", "zone": "Rig Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "Scaled / Rx" },
+    { "day": "Mon", "time": "08:00 PM", "programme": "Yoga", "slug": "yoga", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "All Levels" },
+    { "day": "Mon", "time": "09:30 PM", "programme": "Functional Training", "slug": "functional-training", "zone": "Turf Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "Intermediate" },
+
+    { "day": "Tue", "time": "07:30 AM", "programme": "Cardio", "slug": "cardio", "zone": "Engine Deck", "coach": "Coach Slot 04 (Placeholder)", "level": "All Levels" },
+    { "day": "Tue", "time": "07:00 PM", "programme": "Zumba", "slug": "zumba", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "Open" },
+    { "day": "Tue", "time": "08:30 PM", "programme": "Strength & Powerlifting", "slug": "strength-powerlifting", "zone": "Iron Floor", "coach": "Coach Slot 01 (Placeholder)", "level": "Intermediate" },
+
+    { "day": "Wed", "time": "07:00 AM", "programme": "Functional Training", "slug": "functional-training", "zone": "Turf Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "All Levels" },
+    { "day": "Wed", "time": "06:30 PM", "programme": "CrossFit", "slug": "crossfit", "zone": "Rig Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "Scaled / Rx" },
+    { "day": "Wed", "time": "08:00 PM", "programme": "Yoga", "slug": "yoga", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "Recovery" },
+
+    { "day": "Thu", "time": "07:30 AM", "programme": "Cardio", "slug": "cardio", "zone": "Engine Deck", "coach": "Coach Slot 04 (Placeholder)", "level": "All Levels" },
+    { "day": "Thu", "time": "07:00 PM", "programme": "Zumba", "slug": "zumba", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "Open" },
+    { "day": "Thu", "time": "08:30 PM", "programme": "Strength & Powerlifting", "slug": "strength-powerlifting", "zone": "Iron Floor", "coach": "Coach Slot 01 (Placeholder)", "level": "All Levels" },
+
+    { "day": "Fri", "time": "06:30 PM", "programme": "Functional Training", "slug": "functional-training", "zone": "Rooftop Studio", "coach": "Coach Slot 02 (Placeholder)", "level": "All Levels" },
+    { "day": "Fri", "time": "08:00 PM", "programme": "CrossFit", "slug": "crossfit", "zone": "Rig Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "Scaled / Rx" },
+
+    { "day": "Sat", "time": "09:00 AM", "programme": "CrossFit", "slug": "crossfit", "zone": "Rig Zone", "coach": "Coach Slot 02 (Placeholder)", "level": "Team WOD" },
+    { "day": "Sat", "time": "06:30 PM", "programme": "Yoga", "slug": "yoga", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "Mobility" },
+    { "day": "Sat", "time": "08:00 PM", "programme": "Cardio", "slug": "cardio", "zone": "Engine Deck", "coach": "Coach Slot 04 (Placeholder)", "level": "HIIT" },
+
+    { "day": "Sun", "time": "10:00 AM", "programme": "Personal Training", "slug": "personal-training", "zone": "Full Facility", "coach": "By Appointment", "level": "1-on-1" },
+    { "day": "Sun", "time": "06:30 PM", "programme": "Yoga", "slug": "yoga", "zone": "Rooftop Studio", "coach": "Coach Slot 03 (Placeholder)", "level": "Sunset Flow" }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "isPlaceholder": true,
+  "note": "Gallery slots are placeholders. Drop real gym photographs into assets/images/ and update the src field.",
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Main Iron Floor & Racks",
+      "zone": "Strength Floor",
+      "src": "assets/images/hero-fallback.jpg",
+      "alt": "Barbell and matte black weight plates under blood-red rim lighting (mood placeholder image)",
+      "aspect": "wide",
+      "motif": "plates",
+      "isPlaceholder": true,
+      "tag": "Concept Mood Image"
+    },
+    {
+      "id": "gal-02",
+      "title": "Open-Air Rooftop Deck",
+      "zone": "Rooftop Studio",
+      "src": null,
+      "alt": "Placeholder frame for Toro Fitness rooftop studio photo",
+      "aspect": "tall",
+      "motif": "skyline",
+      "isPlaceholder": true,
+      "tag": "Photo Placeholder"
+    },
+    {
+      "id": "gal-03",
+      "title": "CrossFit Rig & Turf Lane",
+      "zone": "Conditioning",
+      "src": null,
+      "alt": "Placeholder frame for CrossFit rig and turf zone photo",
+      "aspect": "square",
+      "motif": "kettlebell",
+      "isPlaceholder": true,
+      "tag": "Photo Placeholder"
+    },
+    {
+      "id": "gal-04",
+      "title": "Dumbbell Wall & Benches",
+      "zone": "Free Weights",
+      "src": null,
+      "alt": "Placeholder frame for dumbbell rack photo",
+      "aspect": "square",
+      "motif": "barbell",
+      "isPlaceholder": true,
+      "tag": "Photo Placeholder"
+    },
+    {
+      "id": "gal-05",
+      "title": "Evening Mobility & Yoga Zone",
+      "zone": "Rooftop Studio",
+      "src": null,
+      "alt": "Placeholder frame for yoga studio photo",
+      "aspect": "wide",
+      "motif": "arch",
+      "isPlaceholder": true,
+      "tag": "Photo Placeholder"
+    }
+  ]
+}

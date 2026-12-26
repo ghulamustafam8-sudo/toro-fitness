@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update domain before launching on Vercel
+Sitemap: https://torofitness.pk/sitemap.xml

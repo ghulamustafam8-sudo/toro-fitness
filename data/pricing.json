@@ -1,0 +1,66 @@
+{
+  "currency": "PKR",
+  "isPlaceholder": true,
+  "note": "Placeholder membership tiers & prices. Confirm final PKR rates, registration fees, and inclusions with Toro Fitness before launch.",
+  "cycles": [
+    { "id": "monthly", "label": "Monthly", "suffix": "/ month", "badge": null },
+    { "id": "quarterly", "label": "Quarterly", "suffix": "/ 3 months", "badge": "Save XX% (placeholder)" },
+    { "id": "yearly", "label": "Yearly", "suffix": "/ year", "badge": "Best Value (placeholder)" }
+  ],
+  "tiers": [
+    {
+      "id": "iron-access",
+      "name": "Iron Floor",
+      "tagline": "Full gym floor, cardio deck & free weights.",
+      "featured": false,
+      "prices": {
+        "monthly": "PKR X,XXX",
+        "quarterly": "PKR XX,XXX",
+        "yearly": "PKR XX,XXX"
+      },
+      "features": [
+        "Main Strength & Powerlifting floor",
+        "Cardio deck & conditioning area",
+        "Locker & changing room access",
+        "Initial floor orientation (placeholder)"
+      ],
+      "isPlaceholder": true
+    },
+    {
+      "id": "toro-all-access",
+      "name": "Toro All-Access",
+      "tagline": "Main floor plus rooftop studio classes.",
+      "featured": true,
+      "prices": {
+        "monthly": "PKR X,XXX",
+        "quarterly": "PKR XX,XXX",
+        "yearly": "PKR XX,XXX"
+      },
+      "features": [
+        "Everything in Iron Floor",
+        "CrossFit & Functional Training slots",
+        "Rooftop Yoga & Zumba classes",
+        "Monthly baseline check-in (placeholder)"
+      ],
+      "isPlaceholder": true
+    },
+    {
+      "id": "elite-pt",
+      "name": "Personal Coaching",
+      "tagline": "Dedicated 1-on-1 training with full access.",
+      "featured": false,
+      "prices": {
+        "monthly": "PKR XX,XXX",
+        "quarterly": "PKR XX,XXX",
+        "yearly": "PKR XXX,XXX"
+      },
+      "features": [
+        "Everything in Toro All-Access",
+        "Dedicated coach & custom plan",
+        "Scheduled form & progress reviews",
+        "Priority booking window (placeholder)"
+      ],
+      "isPlaceholder": true
+    }
+  ]
+}

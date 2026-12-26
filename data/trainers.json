@@ -1,0 +1,46 @@
+{
+  "isPlaceholder": true,
+  "note": "Trainer profiles are clearly marked placeholders. Replace with verified coach names, certifications, bios, and portrait photos.",
+  "trainers": [
+    {
+      "id": "coach-01",
+      "name": "Coach Name 01",
+      "role": "Head Strength & Powerlifting Coach",
+      "certifications": ["Certification Placeholder"],
+      "specialties": ["Powerlifting", "Hypertrophy", "Barbell Technique"],
+      "bio": "Replace with real coaching background, years of experience, and training philosophy.",
+      "photo": null,
+      "isPlaceholder": true
+    },
+    {
+      "id": "coach-02",
+      "name": "Coach Name 02",
+      "role": "CrossFit & Functional Lead",
+      "certifications": ["Certification Placeholder"],
+      "specialties": ["CrossFit", "Conditioning", "Athletic Mobility"],
+      "bio": "Replace with real coaching background, competitive record if any, and class focus.",
+      "photo": null,
+      "isPlaceholder": true
+    },
+    {
+      "id": "coach-03",
+      "name": "Coach Name 03",
+      "role": "Rooftop Studio — Yoga & Zumba",
+      "certifications": ["Certification Placeholder"],
+      "specialties": ["Vinyasa & Mobility", "Zumba", "Breathwork"],
+      "bio": "Replace with real studio instructor bio, credentials, and session energy.",
+      "photo": null,
+      "isPlaceholder": true
+    },
+    {
+      "id": "coach-04",
+      "name": "Coach Name 04",
+      "role": "Personal Training & Cardio Specialist",
+      "certifications": ["Certification Placeholder"],
+      "specialties": ["1-on-1 Coaching", "Endurance", "Body Recomposition"],
+      "bio": "Replace with real coaching credentials and client onboarding approach.",
+      "photo": null,
+      "isPlaceholder": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "isPlaceholder": true,
+  "note": "No fabricated client transformations or results are shown. Replace with consented member photos and verified timelines.",
+  "items": [
+    {
+      "id": "trans-01",
+      "label": "Member Transformation Slot 01",
+      "programme": "Strength & Powerlifting",
+      "duration": "XX Weeks (Placeholder)",
+      "summary": "Reserved for a real, consented Toro Fitness member story with verified before/after photography.",
+      "beforeLabel": "BEFORE — Photo Placeholder",
+      "afterLabel": "AFTER — Photo Placeholder",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trans-02",
+      "label": "Member Transformation Slot 02",
+      "programme": "Personal Training",
+      "duration": "XX Weeks (Placeholder)",
+      "summary": "Reserved for a real body recomposition or endurance milestone documented by our coaching desk.",
+      "beforeLabel": "BEFORE — Photo Placeholder",
+      "afterLabel": "AFTER — Photo Placeholder",
+      "isPlaceholder": true
+    }
+  ]
+}

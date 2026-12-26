@@ -1,0 +1,81 @@
+/* ============================================================================
+   TORO FITNESS — DESIGN TOKENS
+   Obsidian Black · Blood Red · Brushed Metallic Silver
+   ============================================================================ */
+
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #050506;
+  --bg-carbon: #0b0b0e;
+  --bg-iron: #121216;
+  --bg-elevated: #18181d;
+
+  /* Glassmorphism Surfaces */
+  --glass-bg: rgba(16, 16, 20, 0.62);
+  --glass-bg-strong: rgba(12, 12, 15, 0.84);
+  --glass-bg-hover: rgba(24, 24, 30, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --glass-border-hover: rgba(255, 255, 255, 0.2);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(18px) saturate(135%);
+
+  /* Blood Red Accents */
+  --crimson: #c8101e;
+  --crimson-bright: #e31b2a;
+  --crimson-deep: #6b0810;
+  --crimson-soft: rgba(200, 16, 30, 0.14);
+  --crimson-glow: rgba(200, 16, 30, 0.34);
+
+  /* Metallic Silver & Text */
+  --silver-bright: #f2f4f7;
+  --silver-100: #d8dde4;
+  --silver-200: #a6adb8;
+  --silver-300: #727986;
+  --silver-400: #424751;
+  --silver-gradient: linear-gradient(135deg, #f4f5f7 0%, #9ca3af 48%, #d7dbe2 100%);
+
+  /* Utility */
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1da851;
+  --warning-soft: rgba(226, 179, 84, 0.12);
+  --warning-text: #e2c278;
+
+  /* Typography */
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --gutter: clamp(1.125rem, 4vw, 2.5rem);
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-h: 72px;
+  --mobile-bar-h: 64px;
+
+  /* Radii */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-full: 999px;
+
+  /* Elevation & Motion */
+  --shadow-lg: 0 28px 80px -24px rgba(0, 0, 0, 0.85);
+  --shadow-md: 0 18px 44px -18px rgba(0, 0, 0, 0.72);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-swift: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast: 180ms;
+  --t-base: 320ms;
+  --t-slow: 600ms;
+
+  /* Z-index layers */
+  --z-canvas: 1;
+  --z-content: 10;
+  --z-nav: 140;
+  --z-mobile-bar: 110;
+  --z-fab: 115;
+  --z-drawer: 130;
+  --z-modal: 150;
+  --z-curtain: 180;
+  --z-preloader: 200;
+}

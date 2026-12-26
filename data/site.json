@@ -1,0 +1,89 @@
+{
+  "brand": {
+    "name": "Toro Fitness",
+    "shortName": "TORO",
+    "tagline": "Strength forged in Gulistan-e-Johar.",
+    "subline": "Iron floor, rooftop training studio, and structured coaching built for relentless progress in Karachi.",
+    "domain": "https://torofitness.pk"
+  },
+  "contact": {
+    "address": "A-6, Long Life Bungalows, Block 17, Gulistan-e-Johar, Karachi",
+    "city": "Karachi",
+    "region": "Sindh",
+    "country": "PK",
+    "phoneDisplay": "+92 303 2813646",
+    "phoneRaw": "+923032813646",
+    "whatsappNumber": "923032813646",
+    "email": "torofitnesspk@gmail.com",
+    "hours": "6:00 AM – 1:00 AM",
+    "hoursNote": "To be confirmed by client",
+    "mapsQueryUrl": "https://www.google.com/maps/search/?api=1&query=A-6+Long+Life+Bungalows+Block+17+Gulistan-e-Johar+Karachi",
+    "mapsEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=67.110%2C24.908%2C67.145%2C24.934&layer=mapnik"
+  },
+  "social": {
+    "instagram": { "url": "#", "handle": "@torofitnesspk (placeholder)", "isPlaceholder": true },
+    "facebook": { "url": "#", "handle": "Toro Fitness Karachi (placeholder)", "isPlaceholder": true },
+    "youtube": { "url": "#", "handle": "Toro Fitness (placeholder)", "isPlaceholder": true }
+  },
+  "stats": [
+    { "id": "stat-sqft", "value": 12000, "suffix": "+", "label": "Training Sq Ft", "isPlaceholder": true, "note": "Placeholder stat — confirm exact floor area" },
+    { "id": "stat-programmes", "value": 7, "suffix": "", "label": "Core Programmes", "isPlaceholder": false, "note": "Confirmed programme list" },
+    { "id": "stat-hours", "value": 19, "suffix": "h", "label": "Daily Window", "isPlaceholder": true, "note": "6 AM – 1 AM (to be confirmed)" },
+    { "id": "stat-coaches", "value": 8, "suffix": "+", "label": "Coaching Slots", "isPlaceholder": true, "note": "Placeholder count — confirm team size" }
+  ],
+  "whyToro": [
+    {
+      "index": "01",
+      "title": "Iron First, Zero Noise",
+      "body": "Built around calibrated plates, competition-grade racks, and uncluttered training zones so heavy sessions stay focused."
+    },
+    {
+      "index": "02",
+      "title": "Open-Air Rooftop Studio",
+      "body": "Step above Block 17 for night-breeze conditioning, yoga flows, Zumba energy, and small-group metabolic work."
+    },
+    {
+      "index": "03",
+      "title": "Structured Coaching",
+      "body": "Clear programming across seven disciplines with progression tracks suited for first-time lifters and seasoned athletes alike."
+    },
+    {
+      "index": "04",
+      "title": "Late-Night Accessibility",
+      "body": "Planned extended hours from 6:00 AM to 1:00 AM (to be confirmed) built around Karachi work, campus, and Ramadan schedules."
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": "01",
+      "title": "Book a Free Trial",
+      "body": "Send a quick WhatsApp message with your goal and preferred time slot. No pressure, no hidden signup fees."
+    },
+    {
+      "step": "02",
+      "title": "Walkthrough & Baseline",
+      "body": "Tour the main floor and rooftop studio, meet the coaching desk, and align on the right programme track for your week."
+    },
+    {
+      "step": "03",
+      "title": "Train & Track",
+      "body": "Choose your plan, plug into the weekly class schedule, and log real strength, conditioning, and mobility milestones."
+    }
+  ],
+  "testimonialsNotice": {
+    "isPlaceholder": true,
+    "heading": "Member Voices Coming Soon",
+    "body": "No reviews or testimonials are published here yet. Verified member stories from Gulistan-e-Johar will be added directly once collected by Toro Fitness."
+  },
+  "futurePages": [
+    { "slug": "programmes", "label": "Programmes", "built": false },
+    { "slug": "rooftop-studio", "label": "Rooftop Studio", "built": false },
+    { "slug": "timetable", "label": "Timetable", "built": false },
+    { "slug": "pricing", "label": "Pricing", "built": false },
+    { "slug": "trainers", "label": "Trainers", "built": false },
+    { "slug": "transformations", "label": "Transformations", "built": false },
+    { "slug": "calculators", "label": "Calculators", "built": false },
+    { "slug": "quiz", "label": "Programme Quiz", "built": false },
+    { "slug": "contact", "label": "Contact", "built": false }
+  ]
+}
